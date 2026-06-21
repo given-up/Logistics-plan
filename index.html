@@ -1,0 +1,2000 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>北自科技 - 智能仓储物流案例</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 页面加载器 -->
+  <div id="page-loader">
+    <div class="loader-spinner"></div>
+    <p class="loader-text">加载中…</p>
+  </div>
+
+  <!-- ========== 顶部导航 ========== -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="header-logo">
+        <img src="images/logo.png" alt="北自科技" class="header-logo-img" onerror="this.style.display='none'">
+        <span class="header-logo-text">北自科技</span>
+      </div>
+      <nav class="header-nav" id="mainNav">
+        <!-- JS 根据 CONFIG.chapters 自动生成 -->
+      </nav>
+      <div class="header-dropdown">
+        <button class="btn btn-primary header-dropdown-btn">其他方案 ▾</button>
+        <div class="header-dropdown-menu">
+          <a href="other/robot-sorting.html">🤖 人形机器人智能分拣系统</a>
+          <a href="other/shuttle-storage.html">📦 四向穿梭车密集存储系统</a>
+          <a href="other/box-shuttle.html">📨 箱式穿梭机器人智能储分系统</a>
+          <a href="other/stacker-robot.html">⚙️ 智能堆垛机器人</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== 主内容区 ========== -->
+  <main class="main" id="mainContent">
+
+    <!-- ===== 章节1: 项目概览 ===== -->
+    <section id="ch-overview" class="chapter active">
+
+      <!-- Hero 区 -->
+      <div class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+          <h1 class="hero-title">智能仓储物流系统解决方案</h1>
+          <p class="hero-subtitle">集自动化立体仓储、智能搬运、数字孪生于一体的现代化物流中心</p>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-counter="8761">0</span>
+              <span class="stat-unit">个</span>
+              <span class="stat-label">总货位</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-counter="41">0</span>
+              <span class="stat-unit">台</span>
+              <span class="stat-label">PTR 设备</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-counter="99">0</span>
+              <span class="stat-unit">%</span>
+              <span class="stat-label">系统可用率</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-counter="24">0</span>
+              <span class="stat-unit">/7</span>
+              <span class="stat-label">不间断运行</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 公司介绍 -->
+      <div class="section">
+        <div class="split-2">
+          <div>
+            <h2 class="section-title">关于北自科技</h2>
+            <div class="section-content">
+              <p>北自所（北京）科技发展股份有限公司（简称"北自科技"，股票代码：603082），主要从事<strong>智能物流系统的研发、设计、制造与集成</strong>业务，为客户提供从规划设计、装备定制、软件开发、安装调试、系统集成到客户培训的"交钥匙"一站式服务。</p>
+              <p>公司团队深耕物流领域 <strong>50 余年</strong>，是国务院国资委认定的<strong>"双百企业"</strong>和<strong>"创建世界一流专精特新示范企业"</strong>，被工信部认定为"制造业单项冠军企业""国家技术创新示范企业"。</p>
+              <p>化纤长丝卷装作业智能物流系统<strong>全球市场占有率排名第一</strong>，"复杂装备数字孪生运维管控共性关键技术及标准体系"荣获<strong>国家科学技术进步奖二等奖</strong>。</p>
+            </div>
+          </div>
+          <div class="company-highlights">
+            <div class="highlight-card">
+              <div class="highlight-icon">🏭</div>
+              <div class="highlight-text">
+                <strong>50+ 年</strong>
+                <span>物流领域深耕经验</span>
+              </div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon">🏆</div>
+              <div class="highlight-text">
+                <strong>双百企业</strong>
+                <span>国务院国资委认定</span>
+              </div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon">🥇</div>
+              <div class="highlight-text">
+                <strong>全球第一</strong>
+                <span>化纤长丝智能物流市场</span>
+              </div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon">🎖️</div>
+              <div class="highlight-text">
+                <strong>国家科技进步奖</strong>
+                <span>数字孪生关键技术</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 项目概述 -->
+      <div class="section section-alt">
+        <h2 class="section-title">项目概述</h2>
+        <div class="section-content">
+          <p>本项目位于<strong>北京市西城区XXX路XX号</strong>，为XX科技有限公司打造的<strong>原材料智能存储仓</strong>，执行拆零分拣出库至生产线功能。项目集成立体仓库、AGV搬运、智能分拣和数字孪生监控平台，实现从入库、存储、分拣到出库的全流程自动化管理。</p>
+        </div>
+        <div class="card-grid cols-3" style="margin-top:24px;">
+          <div class="info-card">
+            <div class="info-card-icon">📦</div>
+            <h4>存储规模</h4>
+            <p>PTR 托盘库 <strong>2,492</strong> 库位 + 人工库 <strong>384</strong> 位 + 料箱库 <strong>8,761</strong> 货位</p>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">⚡</div>
+            <h4>出入库能力</h4>
+            <p>入库 <strong>205</strong> 托/小时，出库 <strong>232</strong> 托/小时，回库 89 托/小时</p>
+          </div>
+          <div class="info-card">
+            <div class="info-card-icon">🤖</div>
+            <h4>智能设备</h4>
+            <p><strong>41</strong> 台 PTR 设备 + <strong>8</strong> 台 AGV + STU 料箱机器人 + Q1P 举升机器人</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 设计原则 -->
+      <div class="section">
+        <h2 class="section-title">设计规范及原则</h2>
+        <p class="section-subtitle">系统设计遵循安全性、可靠性、适用性、经济性、易维护性、先进性六大原则</p>
+        <div class="card-grid cols-3">
+          <div class="principle-card">
+            <div class="principle-icon">🛡️</div>
+            <h3>安全性</h3>
+            <p>系统安全联锁、多重防呆机制，确保人员及货物安全，设备和系统运行全程受控</p>
+          </div>
+          <div class="principle-card">
+            <div class="principle-icon">🔒</div>
+            <h3>可靠性</h3>
+            <p>选用成熟可靠的机械结构和国际知名品牌关键部件，保证长期稳定运行</p>
+          </div>
+          <div class="principle-card">
+            <div class="principle-icon">👍</div>
+            <h3>适用性</h3>
+            <p>系统贴合用户需求，操作流程清晰，充分考虑操作可行性和方便性，减少误操作</p>
+          </div>
+          <div class="principle-card">
+            <div class="principle-icon">💰</div>
+            <h3>经济性</h3>
+            <p>在满足要求前提下，采用最经济的投资及运行方案，降低全生命周期成本</p>
+          </div>
+          <div class="principle-card">
+            <div class="principle-icon">🔧</div>
+            <h3>易维护性</h3>
+            <p>模块化设计，主要部件可快拆维护，专用维护工装支持快速维修替换</p>
+          </div>
+          <div class="principle-card">
+            <div class="principle-icon">🚀</div>
+            <h3>先进性</h3>
+            <p>吸收国内外先进成熟技术，选用先进设备，系统具备前瞻性和可扩展性</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 企业使命 -->
+      <div class="section section-alt" style="text-align:center;">
+        <blockquote class="mission-quote">
+          <p>"让物流更准更快更简"</p>
+          <footer>— 北自科技企业使命</footer>
+        </blockquote>
+        <p style="color:var(--gray);">秉承"交付美好，追求卓越"的经营理念，助力制造业数字化、智能化转型升级</p>
+      </div>
+
+    </section>
+
+    <!-- ===== 章节2: 方案展示 ===== -->
+    <section id="ch-solution" class="chapter">
+
+      <!-- 子标签导航 -->
+      <div class="section">
+        <div class="sub-tabs" id="solutionTabs">
+          <button class="tab-btn active" data-tab="tab-layout">布局规划</button>
+          <button class="tab-btn" data-tab="tab-process">工艺流程</button>
+          <button class="tab-btn" data-tab="tab-flow">系统流量</button>
+          <button class="tab-btn" data-tab="tab-arch">系统架构</button>
+        </div>
+
+        <!-- ===== 布局规划 ===== -->
+        <div class="tab-panel active" data-tab="tab-layout">
+
+          <!-- 总体规划 -->
+          <h2 class="section-title">总体规划布局</h2>
+          <div class="section-content">
+            <p>本项目位于<strong>北京市西城区XXX路XX号 B 地块二层</strong>原材料仓库。消防管道下方风管净高 <strong>3.95 米</strong>，桥架下方净高 <strong>4.15 米</strong>，其他区域净高达 <strong>4.3 米</strong>。地面承重 <strong>0.6 吨/㎡</strong>，配备三相五线制 220V/380V ±10%、50Hz 供电系统。</p>
+          </div>
+          <div class="card-grid cols-3" style="margin-top:24px;">
+            <div class="info-card">
+              <div class="info-card-icon">📦</div>
+              <h4>托盘规格</h4>
+              <p>1300×1200×160mm，带货限高 1.8m，承载上限 400kg</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">📏</div>
+              <h4>料箱规格</h4>
+              <p>Tray 盘 650×450×90mm，来料 ≤616×414×400mm，单箱 ≤30kg</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">⚖️</div>
+              <h4>承载能力</h4>
+              <p>PTR 托盘 ≤400kg，AGV 载货 ≤1000kg，超重自动报警</p>
+            </div>
+          </div>
+
+          <!-- 托盘库 -->
+          <h2 class="section-title" style="margin-top:48px;">托盘库布局</h2>
+          <div class="section-subtitle">PTR 托盘库 + 人工托盘库双分区设计</div>
+          <div class="split-2" style="margin-top:24px;">
+            <div>
+              <h3 style="font-size:18px;margin-bottom:12px;">PTR 托盘库</h3>
+              <ul style="list-style:none;padding:0;line-height:2;">
+                <li>📦 库位数：<strong>2,492</strong> 个</li>
+                <li>🤖 PTR 设备：<strong>41 台</strong>（1台备用）</li>
+                <li>⬆️ 入库：<strong>142 托/小时</strong></li>
+                <li>⬇️ 出库：<strong>232 托/小时</strong>（含回库89托）</li>
+                <li>🔌 充电桩：≥12 个，对接位 ≥12 个</li>
+                <li>🖥️ 触摸屏一体机：6 台 + 平板 4 个</li>
+              </ul>
+            </div>
+            <div>
+              <h3 style="font-size:18px;margin-bottom:12px;">人工托盘库</h3>
+              <ul style="list-style:none;padding:0;line-height:2;">
+                <li>📦 存储位：<strong>384</strong> 个</li>
+                <li>🤖 潜伏 AGV：<strong>8 台</strong></li>
+                <li>⬆️ 入库：AGV 搬运至接驳位，人工叉车上架</li>
+                <li>⬇️ 出库：人工叉车直接送至指定位置</li>
+                <li>🔄 转运至料箱库：<strong>63 托/小时</strong></li>
+              </ul>
+            </div>
+          </div>
+          <div class="figure">
+            <img src="images/PTR 托盘库布局.png" alt="PTR托盘库布局图" data-lightbox style="display:block;margin:0 auto;">
+            <p class="figure-caption">PTR 托盘库布局示意图</p>
+          </div>
+
+          <!-- 料箱库 -->
+          <h2 class="section-title" style="margin-top:48px;">料箱库布局</h2>
+          <div class="card-grid cols-3" style="margin-top:24px;">
+            <div class="info-card">
+              <div class="info-card-icon">🏗️</div>
+              <h4>货位规模</h4>
+              <p>总货位 <strong>8,761</strong> 个（存储位 8,210 + 缓存位 551）</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">📥</div>
+              <h4>入库输送线</h4>
+              <p>4 条输送线，一体机+称重+超高检测+相机+扫描枪+打印机</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">📤</div>
+              <h4>出库工作站</h4>
+              <p>4 个在线拣选工作站，5 等待位+1 使用位，一体机+鼠键+扫描枪</p>
+            </div>
+          </div>
+          <div class="figure">
+            <img src="images/料箱库布局.png" alt="料箱库布局示意图" data-lightbox style="display:block;margin:0 auto;">
+            <p class="figure-caption">料箱库布局示意图</p>
+          </div>
+
+          <!-- 存储单元 -->
+          <h2 class="section-title" style="margin-top:48px;">存储单元规划</h2>
+          <div class="split-2" style="margin-top:24px;">
+            <div class="info-card" style="text-align:left;">
+              <h4 style="font-size:16px;">📦 托盘货物单元</h4>
+              <ul style="list-style:none;padding:0;line-height:2;font-size:14px;">
+                <li>托盘尺寸：1300×1200×160mm</li>
+                <li>货物单元：1300×1200×1800mm</li>
+                <li>料箱码垛在托盘上</li>
+                <li>料箱尺寸：650×450×400mm</li>
+              </ul>
+            </div>
+            <div class="info-card" style="text-align:left;">
+              <h4 style="font-size:16px;">📏 Tray 盘设计</h4>
+              <ul style="list-style:none;padding:0;line-height:2;font-size:14px;">
+                <li>Tray 盘尺寸：650×450mm</li>
+                <li>最大承重：30kg</li>
+                <li>颜色：深灰 RAL7011</li>
+                <li>每个托盘粘贴唯一编码</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 工艺流程 ===== -->
+        <div class="tab-panel" data-tab="tab-process">
+          <h2 class="section-title">工艺流程说明</h2>
+          <p class="section-subtitle">覆盖入库→出库→补料→隔离→退库全场景</p>
+
+          <!-- 入库流程 -->
+          <div class="flow-section">
+            <h3 style="font-size:20px;margin-bottom:12px;">📥 入库工艺流程</h3>
+            <div class="flow-steps">
+              <div class="flow-step">
+                <div class="flow-step-num">1</div>
+                <h4>月台卸车码盘</h4>
+                <p>人工卸车后进行码盘，对来料抽检。合格品用手持终端绑定物料信息</p>
+              </div>
+              <div class="flow-step">
+                <div class="flow-step-num">2</div>
+                <h4>搬运至接驳区</h4>
+                <p>整托搬运至 2F 入库接驳区。不合格品走退货或返修流程</p>
+              </div>
+              <div class="flow-step">
+                <div class="flow-step-num">3</div>
+                <h4>系统下发任务</h4>
+                <p>WMS 推送入库任务，立库系统下发 AGV/PTR 搬运指令</p>
+              </div>
+              <div class="flow-step">
+                <div class="flow-step-num">4</div>
+                <h4>分区入库存储</h4>
+                <p>PTR 库：PTR 直送货架 | 人工库：AGV→接驳位→人工上架 | 料箱库：AGV→接驳位→拆托倒箱→机器人入架</p>
+              </div>
+              <div class="flow-step">
+                <div class="flow-step-num">5</div>
+                <h4>质检与状态更新</h4>
+                <p>合格入库完成。不合格自动生成出库任务，AGV 搬运至退库接驳位</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 出库流程 -->
+          <div class="flow-section" style="margin-top:48px;">
+            <h3 style="font-size:20px;margin-bottom:12px;">📤 出库工艺流程</h3>
+            <div class="flow-steps">
+              <div class="flow-step">
+                <div class="flow-step-num">1</div>
+                <h4>全库存匹配</h4>
+                <p>人工进行全库存匹配，下发拣货任务。WMS 推送拣货指令</p>
+              </div>
+              <div class="flow-step">
+                <div class="flow-step-num">2</div>
+                <h4>优先级判断</h4>
+                <p>待上线区有库存→直接出库到工单 | 拆包区有库存→拆包→绑定容器码→待上线区→出库</p>
+              </div>
+              <div class="flow-step">
+                <div class="flow-step-num">3</div>
+                <h4>立库系统出库</h4>
+                <p>料箱库→机器人搬运→人工转运到待上线区 | 人工库→绑定容器码→转运待上线区</p>
+              </div>
+              <div class="flow-step">
+                <div class="flow-step-num">4</div>
+                <h4>AGV 搬运</h4>
+                <p>需回库时 PTR 搬运到出库接驳区→人工转运拆包区→物料分拣→尾托回库</p>
+              </div>
+              <div class="flow-step">
+                <div class="flow-step-num">5</div>
+                <h4>直送模式</h4>
+                <p>可直接选择由人工库直送到产线，跳过中间环节</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 补料流程 -->
+          <div class="flow-section" style="margin-top:48px;">
+            <h3 style="font-size:20px;margin-bottom:12px;">🔄 补料工艺流程</h3>
+            <div class="section-content">
+              <p>人工接受补料信息后，<strong>可选择人工库直送或立库系统下发</strong>：</p>
+              <div class="split-2" style="margin-top:16px;">
+                <div class="info-card" style="text-align:left;">
+                  <h4>人工直送路径</h4>
+                  <p style="font-size:14px;">PDA 录入→WMS 生成补料任务→人工直送→按补料需求出库→完成</p>
+                </div>
+                <div class="info-card" style="text-align:left;">
+                  <h4>立库系统路径</h4>
+                  <p style="font-size:14px;">WMS 下发→托盘库：PTR 搬运至出库接驳区→人工出库，尾盘回库 | 料箱库：机器人搬运至工作台→人工出库，尾盘回库→笼车转运上线</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 隔离 + 退库 -->
+          <div class="split-2" style="margin-top:48px;">
+            <div class="flow-section">
+              <h3 style="font-size:20px;margin-bottom:12px;">🚫 在库隔离工艺</h3>
+              <div class="section-content" style="font-size:14px;">
+                <p>上位系统判断需隔离→WMS 下发转储单至隔离库→立库系统判断是否存在两种状态物料：</p>
+                <ul style="margin-left:20px;line-height:2;">
+                  <li>存在：AGV 搬运至出库接驳位→人工物料转移至新托盘→原物料回库</li>
+                  <li>不存在：完成转储任务，更新物料信息</li>
+                </ul>
+                <p>可随时更改库存物料状态值，查明不合格批次→出库→AGV 搬运至不良品库处理</p>
+              </div>
+            </div>
+            <div class="flow-section">
+              <h3 style="font-size:20px;margin-bottom:12px;">↩️ 退库工艺流程</h3>
+              <div class="section-content" style="font-size:14px;">
+                <p>接到工单取消指令→WMS 下发所有物料逆向退库任务→人工将产线/待上线区货物转运至接驳位→立库系统下发 AGV 搬运任务→退货物料上架。</p>
+                <p>支持抽检有问题批次回库及出库区拆零返库作业，实现完整的逆向物流能力。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 系统流量 ===== -->
+        <div class="tab-panel" data-tab="tab-flow">
+          <h2 class="section-title">系统流量说明</h2>
+
+          <div class="card-grid cols-2" style="margin-top:24px;">
+            <div class="info-card">
+              <div class="info-card-icon">🤖</div>
+              <h4>PTR 设备流量</h4>
+              <table class="param-table" style="margin-top:12px;">
+                <tr><td class="param-label">入库</td><td>≥ 142 托/小时</td></tr>
+                <tr><td class="param-label">出库</td><td>≥ 232 托/小时</td></tr>
+                <tr><td class="param-label">回库</td><td>89 托/小时</td></tr>
+              </table>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🚗</div>
+              <h4>潜伏 AGV 流量</h4>
+              <table class="param-table" style="margin-top:12px;">
+                <tr><td class="param-label">顶升 AGV 入库</td><td>≥ 62 托/小时</td></tr>
+                <tr><td class="param-label">转运至料箱库</td><td>63 托/小时</td></tr>
+              </table>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">📦</div>
+              <h4>料箱机器人流量</h4>
+              <table class="param-table" style="margin-top:12px;">
+                <tr><td class="param-label">补货入库</td><td>≥ 410 箱/小时</td></tr>
+                <tr><td class="param-label">出库+回库</td><td>≥ 490 箱/小时</td></tr>
+              </table>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">📊</div>
+              <h4>仿真验证结果</h4>
+              <table class="param-table" style="margin-top:12px;">
+                <tr><td class="param-label">系统总效率</td><td>533 PL/H</td></tr>
+                <tr><td class="param-label">PTR 效率</td><td>468 PL/H（单车 11.4 PL/H）</td></tr>
+                <tr><td class="param-label">PTR 利用率</td><td>约 89%</td></tr>
+                <tr><td class="param-label">AGV 效率</td><td>65 PL/H（单车 8 PL/H）</td></tr>
+                <tr><td class="param-label">AGV 利用率</td><td>约 86%</td></tr>
+              </table>
+            </div>
+          </div>
+          <p style="margin-top:16px;color:var(--gray);font-size:13px;">* 采用 Flexsim 三维仿真软件建模仿真验证，仿真运行 2.5 小时（含 0.5h 预热），41台PTR + 8台AGV</p>
+          <div class="figure">
+            <img src="images/solution/image27.png" alt="仿真计算示意图" data-lightbox>
+            <p class="figure-caption">Flexsim 系统仿真模型</p>
+          </div>
+        </div>
+
+        <!-- ===== 系统架构 ===== -->
+        <div class="tab-panel" data-tab="tab-arch">
+          <h2 class="section-title">系统架构</h2>
+
+          <h3 style="font-size:20px;margin-top:32px;">总体架构</h3>
+          <div class="section-content">
+            <p>物流系统由<strong>货架、物流设备、设备控制系统、WCS、数字孪生系统、WMS</strong>等部分组成。北自科技可提供红框内的全部内容，其中 WMS、数字孪生、厂内 TMS 为可选项。</p>
+            <p>WCS 介于 WMS 和设备控制系统之间：一方面接收 WMS 指令下发设备控制，另一方面将设备状态实时反馈给 WMS 和人机交互 UI。支持与第三方 WMS、设备控制系统对接。</p>
+          </div>
+          <div class="figure">
+            <img src="images/solution/image31.png" alt="系统总体架构图" data-lightbox>
+            <p class="figure-caption">物流系统总体架构示意图</p>
+          </div>
+
+          <h3 style="font-size:20px;margin-top:48px;">分层架构</h3>
+          <div class="card-grid cols-4" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">🏢</div>
+              <h3>业务管理层</h3>
+              <p>企业 WMS、TMS 等上级管理系统，下发出入库任务</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📋</div>
+              <h3>仓库执行层</h3>
+              <p>WMS：接收上游任务→发送调度监控层→跟踪物流信息→策略配置→报表</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🎛️</div>
+              <h3>仓库控制层</h3>
+              <p>WCS：接收管理层指令→分解下发作业层→统一调度→状态监视→报警→日志</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">⚙️</div>
+              <h3>仓库设备层</h3>
+              <p>PLC/机器人/伺服控制器，控制四向车、输送机等现场设备执行指令</p>
+            </div>
+          </div>
+
+          <h3 style="font-size:20px;margin-top:48px;">网络架构</h3>
+          <div class="section-content">
+            <p>设备自动化控制采用 <strong>PROFINET</strong> 工业以太网总线，核心 CPU 双网卡模式。WMS/WCS/数据库/应用服务器在企业信息网中，WCS 双网卡实现信息网与设备控制网的互通。</p>
+            <p>网络满足双连接冗余、设备双冗余、供电双冗余要求。</p>
+          </div>
+          <div class="figure">
+            <img src="images/solution/image203.png" alt="网络架构图" data-lightbox style="display:block;margin:0 auto;">
+            <p class="figure-caption">物流系统网络架构示意图</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 章节3: 软件系统 ===== -->
+    <section id="ch-software" class="chapter">
+
+      <div class="section">
+        <!-- 子标签导航 -->
+        <div class="sub-tabs" id="softwareTabs">
+          <button class="tab-btn active" data-tab="sw-overview">总体设计</button>
+          <button class="tab-btn" data-tab="sw-wms">WMS</button>
+          <button class="tab-btn" data-tab="sw-wcs">WCS</button>
+          <button class="tab-btn" data-tab="sw-twin">数字孪生</button>
+          <button class="tab-btn" data-tab="sw-hci">超融合架构</button>
+        </div>
+
+        <!-- ===== 总体设计 ===== -->
+        <div class="tab-panel active" data-tab="sw-overview">
+
+          <h2 class="section-title">软件系统总体设计</h2>
+          <div class="section-content">
+            <p>本项目通过一整套<strong>仓储智能管理调度系统</strong>，集中调度和控制所有仓储物流设备设施（托盘输送线、箱式输送线、料箱机器人、AGV、充电设备等）。系统与上位系统（企业 WMS）无缝集成，实时交互调度指令，实现<strong>物流、信息流、数据流全流程智能化、可视化、自动化</strong>运作。</p>
+          </div>
+
+          <!-- 4层架构 -->
+          <h3 style="font-size:18px;margin-top:32px;">系统整体架构（4层）</h3>
+          <div class="card-grid cols-4" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">🏢</div>
+              <h3>业务管理层</h3>
+              <p>企业 WMS、TMS 等上级管理系统，下发出入库任务与业务指令</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📋</div>
+              <h3>仓库执行层（WMS）</h3>
+              <p>接收上游系统任务→发送调度监控层→跟踪物流信息→策略配置→报表</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🎛️</div>
+              <h3>仓库控制层（WCS）</h3>
+              <p>接收管理层指令→分解下发作业层→统一调度→状态监视→报警日志</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">⚙️</div>
+              <h3>仓库设备层</h3>
+              <p>PLC/机器人/伺服控制器，控制四向车、输送机等现场设备执行指令</p>
+            </div>
+          </div>
+          <p style="margin-top:16px;color:var(--gray);font-size:13px;">* 各层相对独立，上级系统故障时下层仍可独立运行，故障恢复后自动同步数据</p>
+
+          <!-- 技术架构 -->
+          <h3 style="font-size:18px;margin-top:40px;">系统技术架构（4层）</h3>
+          <div class="card-grid cols-4" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">🌐</div>
+              <h3>接入层</h3>
+              <p>PC 浏览器 + PDA（小程序/H5），Nginx 统一代理前端请求</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🖥️</div>
+              <h3>应用层</h3>
+              <p>自研 Vue 组件 + 异步 Task 框架，支持第三方系统异步交互与失败重试</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🧩</div>
+              <h3>低代码平台层</h3>
+              <p>拖拽生成列表页 + 配置生成表单 + 流程引擎 + 电子表单 + 单点登录</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">☁️</div>
+              <h3>基建层</h3>
+              <p>Docker+Kubernetes 容器编排，支持 Windows/Linux/麒麟，x86/ARM</p>
+            </div>
+          </div>
+          <div class="figure" style="margin-top:24px;">
+            <img src="images/software/image30.png" alt="系统技术架构图" data-lightbox>
+            <p class="figure-caption">系统技术架构示意图</p>
+          </div>
+
+          <!-- 网络结构 -->
+          <h3 style="font-size:18px;margin-top:40px;">系统网络结构</h3>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="info-card">
+              <div class="info-card-icon">🔗</div>
+              <h4>连接冗余</h4>
+              <p>从业主方到立库自有的网络连接为双连接</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🖧</div>
+              <h4>设备冗余</h4>
+              <p>网络节点设备双冗余，中控室交换机双电源</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">⚡</div>
+              <h4>供电冗余</h4>
+              <p>一路中控室电源 + 一路 UPS 供电</p>
+            </div>
+          </div>
+
+          <!-- 设计规范 -->
+          <h3 style="font-size:18px;margin-top:40px;">总体设计规范</h3>
+          <div class="card-grid cols-2" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">📐</div>
+              <h3>可伸缩与开放性</h3>
+              <p>应用软件具备可伸缩性和开放性，有利于系统扩展和与其他系统集成</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📏</div>
+              <h3>规范化开发</h3>
+              <p>遵循软件工程化设计原则及国家标准，需求分析→设计→测试→维护全流程规范化</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">😊</div>
+              <h3>友好人机界面</h3>
+              <p>贴近操作习惯，现场设备监视与控制直观方便，提供准确一致的用户文档</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🧱</div>
+              <h3>模块化结构</h3>
+              <p>模块化、层次性、独立性，先进开发工具，降低维护频率，提高维护效率</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== WMS ===== -->
+        <div class="tab-panel" data-tab="sw-wms">
+
+          <h2 class="section-title">管理信息系统（WMS）</h2>
+
+          <!-- 资质 -->
+          <div class="section-content">
+            <p>北自科技拥有 <strong>CMMI 五级证书</strong>（软件能力成熟度模型集成最高级）、<strong>CS4 等级证书</strong>（信息系统建设和服务能力）、信息安全管理体系认证（ISO27001）、信息技术服务管理体系认证（ISO20000）。WMS、WCS 均为<strong>自主研发</strong>，取得数十个计算机软件著作权，协助多个医药行业客户成功通过 GSP、GMP 认证。</p>
+          </div>
+
+          <!-- WMS特点 -->
+          <h3 style="font-size:18px;margin-top:32px;">WMS 核心特点</h3>
+          <div class="card-grid cols-2" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">🏭</div>
+              <h3>覆盖全厂</h3>
+              <p>一套软件覆盖原材料库、成品库、线边库。支持托盘立库、MiniLoad、多穿库、四向车库等各种仓储类型，与我公司自动化立体仓库控制板块无缝集成</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">⚡</div>
+              <h3>功能强大</h3>
+              <p>MVC 三层架构，模块化管理。支持数据区自维护、自定义应用功能、多语言（中英文）、自动更新、细粒度权限控制、审计日志</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📱</div>
+              <h3>移动端支持</h3>
+              <p>基于无线网络的 PDA 移动端操作，支持一物一码扫码跟踪，自动/手动多种配送模式</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🔄</div>
+              <h3>全业务覆盖</h3>
+              <p>采购收货→质检→上架→生产领料→下架→拣选→配送→线边收料→报工入库→成品上架→销售下架→拣货→备货→发货→装车</p>
+            </div>
+          </div>
+
+          <!-- WMS 功能模块 -->
+          <h3 style="font-size:18px;margin-top:40px;">WMS 核心功能模块</h3>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="info-card">
+              <div class="info-card-icon">📥</div>
+              <h4>入库管理</h4>
+              <p>单据管理→收货→组盘→上架→记账→空托盘入库→平库入库→脱机入库</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">📤</div>
+              <h4>出库管理</h4>
+              <p>订单波次→分配下架→拣货→记账→配送→发货→平库出库→电子看板</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">📊</div>
+              <h4>库存管理</h4>
+              <p>多级库存（托盘/料箱/一物一码）、有效期维护、冻结/解冻、库存移动、库存调整</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🔍</div>
+              <h4>质检管理</h4>
+              <p>收货质检→上架质检→出库质检→库存质检→不合格品隔离与处理</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">📋</div>
+              <h4>策略配置</h4>
+              <p>货位分配（7原则）| 波次策略（8原则）| 拣货策略（3模式）| 库存周转（7原则）| 补货策略（4模式）| 盘点策略（4模式）</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🔗</div>
+              <h4>接口管理</h4>
+              <p>与 ERP/MES/SCADA/TMS/SRM 等系统通过接口服务对接，打破信息孤岛</p>
+            </div>
+          </div>
+
+          <!-- 货位分配策略 -->
+          <h3 style="font-size:18px;margin-top:40px;">智能货位分配策略</h3>
+          <div class="card-grid cols-4" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">📌</div>
+              <h3>分巷道存取</h3>
+              <p>同种产品均匀分散在不同巷道，防止单巷道阻塞导致物流中断</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">⚖️</div>
+              <h3>货架受力均匀</h3>
+              <p>上轻下重、分散存放，防止货架变形倾覆</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📍</div>
+              <h3>最短路径</h3>
+              <p>计算AGV水平+垂直方向最短距离，就近出入库</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📊</div>
+              <h3>ABC 分类</h3>
+              <p>A类优先存放出库最快区域，B类次之，C类再次</p>
+            </div>
+          </div>
+          <div class="figure" style="margin-top:24px;">
+            <img src="images/software/image48.png" alt="WMS权限管理界面" data-lightbox>
+            <p class="figure-caption">WMS 权限管理 — 支持到每个功能按钮的细粒度控制</p>
+          </div>
+        </div>
+
+        <!-- ===== WCS ===== -->
+        <div class="tab-panel" data-tab="sw-wcs">
+
+          <h2 class="section-title">监控调度系统（WCS）</h2>
+          <div class="section-content">
+            <p>WCS（Warehouse Control System）是介于 <strong>WMS 和设备控制系统之间</strong>的一层管理控制系统：一方面接收 WMS 指令下发设备执行，另一方面将设备状态实时反馈给 WMS 和人机交互 UI。可集成不同厂家、不同类型的物流设备。</p>
+          </div>
+
+          <!-- WCS 3大模块 -->
+          <h3 style="font-size:18px;margin-top:32px;">WCS 三大功能模块</h3>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">⚙️</div>
+              <h3>管理模块</h3>
+              <p>系统参数配置、功能管理、任务管理、统计分析、接口管理。支持不同颜色显示设备通讯状态，记录关键节点日志</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🎯</div>
+              <h3>调度模块</h3>
+              <p>自动化调度、作业调度：按约定策略将出入库任务分解并下发给 AGV/输送机/堆垛机等设备，优化设备间协调配合</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📡</div>
+              <h3>监控模块</h3>
+              <p>实时显示设备运行状态、任务执行进度、异常报警。支持远程控制——通过点击监控界面直接操控现场设备</p>
+            </div>
+          </div>
+
+          <!-- WCS 调度模式 -->
+          <h3 style="font-size:18px;margin-top:40px;">调度模式</h3>
+          <div class="split-2" style="margin-top:16px;">
+            <div class="info-card" style="text-align:left;">
+              <h4>🚗 自动调度模式</h4>
+              <p style="font-size:14px;">WCS 按约定调度策略自动分解任务、路径最优分配→设备控制系统→AGV/输送机自动执行→完成信号回传→WMS 记账。全程无需人工干预。</p>
+            </div>
+            <div class="info-card" style="text-align:left;">
+              <h4>🖐️ 手动调度模式（黑箱模式）</h4>
+              <p style="font-size:14px;">运维人员在监控界面手动指定设备、路径、目标位置，适用于异常处理或特殊作业场景。</p>
+            </div>
+          </div>
+
+          <div class="figure" style="margin-top:24px;">
+            <img src="images/WCS 功能模块示意图.png" alt="WCS系统界面" data-lightbox style="display:block;margin:0 auto;">
+            <p class="figure-caption">WCS 监控调度系统界面 — 实时显示设备通讯状态、任务执行情况</p>
+          </div>
+        </div>
+
+        <!-- ===== 数字孪生 ===== -->
+        <div class="tab-panel" data-tab="sw-twin">
+
+          <h2 class="section-title">数字孪生 3D 监控系统</h2>
+          <div class="section-content">
+            <p>通过<strong>三维建模手段等比例还原</strong>整个仓储物流现场的设备、物料、建筑等要素模型，采集设备运行数据、状态数据、业务数据，实现<strong>虚实高精度映射</strong>和<strong>实时数据可视化监控</strong>，为用户提供前所未有的全局视角来管理自动化仓储系统。</p>
+          </div>
+
+          <!-- 技术目标 -->
+          <h3 style="font-size:18px;margin-top:32px;">技术目标</h3>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="info-card">
+              <div class="info-card-icon">🔗</div>
+              <h4>虚实实时映射</h4>
+              <p>物理→数字交互延迟控制在<strong>毫秒级</strong>，真实还原设备运动路径与状态</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">📊</div>
+              <h4>全要素融合</h4>
+              <p>融合人员、设备、物料、环境、流程等多维度数据，实现全方位可视化</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🔍</div>
+              <h4>全生命周期追溯</h4>
+              <p>记录每一箱物料在各环节的时间、空间和物理位置关联关系，支持按"物"精准追溯</p>
+            </div>
+          </div>
+
+          <!-- 4大功能模块 -->
+          <h3 style="font-size:18px;margin-top:40px;">四大功能模块</h3>
+          <div class="card-grid cols-4" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">🎨</div>
+              <h3>可视化监控</h3>
+              <p>3D场景漫游、设备状态实时展示、不同颜色标记状态、逐巷道逐货位查看</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🔧</div>
+              <h3>设备管理</h3>
+              <p>设备详细信息查看、异常报警定位、维护模式查询、历史维修数据分析</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📈</div>
+              <h3>统计分析</h3>
+              <p>设备效率、利用率、运行时间统计，柱状图/折线图展示，能耗分析</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🛠️</div>
+              <h3>系统管理</h3>
+              <p>用户权限、系统日志、故障模型库、数据备份恢复</p>
+            </div>
+          </div>
+
+          <!-- 数字孪生特点 -->
+          <h3 style="font-size:18px;margin-top:40px;">数字孪生核心特点</h3>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">⚡</div>
+              <h3>高实时性</h3>
+              <p>虚实交互延迟控制在 ms 级，设备状态、任务进程实时同步至数字模型</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🔄</div>
+              <h3>全要素互联互通</h3>
+              <p>人员、设备、物料、环境、流程等全要素可被编码，实现彼此间的互联互通与数据共享</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🤖</div>
+              <h3>预测性维护</h3>
+              <p>基于专家经验模型+AI分析，实现故障快速诊断，支持预警与预防性维修建议</p>
+            </div>
+          </div>
+
+          <!-- 设备培训 -->
+          <div style="margin-top:40px;">
+            <h3 style="font-size:18px;margin-bottom:8px;">🎓 数字化设备培训</h3>
+            <p style="color:var(--gray);">数字孪生平台实现人机交互式设备教程培训——设备结构认知、操作使用、安全事项、维护保养等多维度培训，支持 <strong>VR 和 PC</strong> 两种交互模式。</p>
+          </div>
+
+          <div class="figure" style="margin-top:24px;">
+            <img src="images/数字孪生 3D 监控系统 — 仓库全场景可视化实时监控.png" alt="数字孪生3D监控界面" data-lightbox style="display:block;margin:0 auto;">
+            <p class="figure-caption">数字孪生 3D 监控系统 — 仓库全场景可视化实时监控</p>
+          </div>
+        </div>
+
+        <!-- ===== 超融合架构 ===== -->
+        <div class="tab-panel" data-tab="sw-hci">
+
+          <h2 class="section-title">服务器性能及高可用架构</h2>
+
+          <!-- 超融合特点 -->
+          <h3 style="font-size:18px;margin-top:24px;">超融合架构优势</h3>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">⚡</div>
+              <h3>高性能</h3>
+              <p>计算-存储-网络深度融合架构，相比传统架构更高更快更高效，尤其在密集 I/O 场景优势显著</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🔧</div>
+              <h3>架构简单</h3>
+              <p>万兆以太网互联，无需专用 SAN 存储设备，减少硬件投资</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📈</div>
+              <h3>弹性扩展</h3>
+              <p>起步规模小、扩展能力强，增加节点即可提升性能。水平扩展只需添加服务器→连接网络→执行扩容命令</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🛡️</div>
+              <h3>数据高可靠</h3>
+              <p>同一数据块多副本分布在不同节点，单节点故障不影响数据可用性。自动数据校验、修复与备份</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🔄</div>
+              <h3>业务零中断</h3>
+              <p>节点维护时虚拟机在线迁移至其他节点，业务应用不中断。故障时自动触发 HA 机制</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">💚</div>
+              <h3>绿色节能</h3>
+              <p>通用 x86 服务器+万兆交换机，无特殊硬件，降低能耗和机房空间占用</p>
+            </div>
+          </div>
+
+          <!-- 超融合架构图 -->
+          <div class="split-2" style="margin-top:32px;">
+            <div class="figure">
+              <img src="images/超融合部署架构图.png" alt="超融合部署架构图" data-lightbox>
+              <p class="figure-caption">超融合部署架构图</p>
+            </div>
+            <div class="figure">
+              <img src="images/超融合部署拓展图.png" alt="超融合部署扩展图" data-lightbox>
+              <p class="figure-caption">超融合部署扩展图</p>
+            </div>
+          </div>
+
+          <!-- 方案设计 -->
+          <h3 style="font-size:18px;margin-top:32px;">方案设计</h3>
+          <div class="card-grid cols-2" style="margin-top:16px;">
+            <div class="info-card" style="text-align:left;">
+              <h4>🖥️ 计算资源</h4>
+              <p style="font-size:14px;">采用超融合一体机（x86服务器），构建企业云架构最小部署单元。Docker+Kubernetes 容器编排管理。</p>
+            </div>
+            <div class="info-card" style="text-align:left;">
+              <h4>💾 存储资源</h4>
+              <p style="font-size:14px;">基于 x86 服务器的分布式存储，数据多副本保护，支持 HDFS/S3 等外部存储备份。</p>
+            </div>
+            <div class="info-card" style="text-align:left;">
+              <h4>🌐 网络资源</h4>
+              <p style="font-size:14px;">标准万兆以太网交换机，分布式网络架构（核心层+汇聚层+接入层），支持链路聚合。</p>
+            </div>
+            <div class="info-card" style="text-align:left;">
+              <h4>🛡️ 安全方案</h4>
+              <p style="font-size:14px;">超融合平台内置防火墙、数据加密、访问控制。统一管理平台实现计算+存储+网络一体化运维。</p>
+            </div>
+          </div>
+
+          <!-- 部署配置 -->
+          <div class="cta-section" style="margin-top:32px;">
+            <h3>高可用配置</h3>
+            <p>双机热备 + 双路供电（一路市电+一路UPS）+ 磁盘 RAID + 数据多副本 + 在线迁移 + HA 自动故障切换</p>
+            <p style="font-size:14px;color:var(--gray);margin-top:8px;">确保系统 7×24 小时持续稳定运行，年可用率 ≥ 99.9%</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 章节4: 核心设备 ===== -->
+    <section id="ch-equipment" class="chapter">
+
+      <div class="section">
+        <!-- 子标签导航 -->
+        <div class="sub-tabs" id="equipmentTabs">
+          <button class="tab-btn active" data-tab="eq-shelf">货架系统</button>
+          <button class="tab-btn" data-tab="eq-stu">STU 机器人</button>
+          <button class="tab-btn" data-tab="eq-ptr">PTR 设备</button>
+          <button class="tab-btn" data-tab="eq-agv">搬运 AGV</button>
+          <button class="tab-btn" data-tab="eq-charge">充电系统</button>
+        </div>
+
+        <!-- ===== 货架系统 ===== -->
+        <div class="tab-panel active" data-tab="eq-shelf">
+          <h2 class="section-title">料箱货架系统</h2>
+
+          <div class="card-grid cols-2" style="margin-top:24px;">
+            <div class="info-card" style="text-align:left;">
+              <h4>📐 货架材料与规格</h4>
+              <ul style="list-style:none;padding:0;line-height:2.2;font-size:14px;">
+                <li>🟦 钢材：SS400 / Q235B，弹性模量 206GPa，屈服强度 235MPa</li>
+                <li>📏 立柱片：横撑+斜撑+螺栓连接，增强柱片强度</li>
+                <li>🔩 横梁：两只柱卡与"C"型钢抱合焊接，配安全销</li>
+                <li>🏗️ 机架：冷轧钢材 ≥3.0mm，防腐喷塑处理</li>
+              </ul>
+            </div>
+            <div class="info-card" style="text-align:left;">
+              <h4>⚡ 存储规模</h4>
+              <ul style="list-style:none;padding:0;line-height:2.2;font-size:14px;">
+                <li>📦 托盘尺寸：1300×1200×160mm</li>
+                <li>📏 货物单元：1300×1200×1800mm</li>
+                <li>🔲 料箱尺寸：650×450×400mm</li>
+                <li>📊 PTR 托盘库：<strong>2,492</strong> 库位</li>
+                <li>📊 人工托盘库：<strong>384</strong> 存储位</li>
+                <li>📊 料箱库：<strong>8,761</strong> 货位</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">输送线技术要求（28项标准）</h3>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">🛡️</div>
+              <h3>安全防护</h3>
+              <p>末端防过冲掉落，死挡或防冲出措施，料箱与死挡接触避免过大冲击力</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🧩</div>
+              <h3>模块化设计</h3>
+              <p>输送线模块化利于检修，辊筒独立支架可单个拆装，快速卡紧方式固定</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">⚙️</div>
+              <h3>驱动标准</h3>
+              <p>变频器控制皮带线，整体式电机减速器，免维护型润滑油，寿命＞10年</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📐</div>
+              <h3>精密要求</h3>
+              <p>料箱停止精度 ≤20mm，挡边可调范围 ±20mm，地脚可调 ≥±30mm</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🔥</div>
+              <h3>阻燃安全</h3>
+              <p>传送带具有阻燃性（ISO 340/DIN 22103），电机有过热过载保护</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🎯</div>
+              <h3>智能传感</h3>
+              <p>货物感应光电（有货自动开/无货自动停），外形检测超高物料，扫码器加防护</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== STU 机器人 ===== -->
+        <div class="tab-panel" data-tab="eq-stu">
+          <h2 class="section-title">STU 料箱机器人</h2>
+          <div class="section-subtitle">单巷道多机并行 · 适配高位仓库 · 滑触供电 24h 连续作业</div>
+
+          <div class="split-2" style="margin-top:24px;">
+            <div>
+              <div class="figure">
+                <img src="images/STU机器人.jpg" alt="STU料箱机器人" data-lightbox style="display:block;margin:0 auto;max-height:300px;object-fit:contain;">
+                <p class="figure-caption">STU 料箱机器人</p>
+              </div>
+            </div>
+            <div>
+              <h3 style="font-size:18px;margin-bottom:16px;">六大功能特性</h3>
+              <div class="card-grid cols-2" style="gap:12px;">
+                <div class="principle-card" style="padding:16px;">
+                  <h4>⚡ 高效转运</h4>
+                  <p style="font-size:13px;">超高速行走举升，单巷道可部署多机并行，大幅提效</p>
+                </div>
+                <div class="principle-card" style="padding:16px;">
+                  <h4>🔄 高适应性</h4>
+                  <p style="font-size:13px;">承载式底盘、轻量化机身，适配箱式横梁货架、料箱、纸箱</p>
+                </div>
+                <div class="principle-card" style="padding:16px;">
+                  <h4>📦 高密存储</h4>
+                  <p style="font-size:13px;">适配高位仓库，可拓展至多层组合，超高立体仓存储</p>
+                </div>
+                <div class="principle-card" style="padding:16px;">
+                  <h4>🛡️ 高安全性</h4>
+                  <p style="font-size:13px;">系统安全联锁、避障激光、多重防呆机制</p>
+                </div>
+                <div class="principle-card" style="padding:16px;">
+                  <h4>🔧 维护便捷</h4>
+                  <p style="font-size:13px;">模块化设计，主要部件可快拆维护，专用维护工装</p>
+                </div>
+                <div class="principle-card" style="padding:16px;">
+                  <h4>🔌 连续作业</h4>
+                  <p style="font-size:13px;">滑触供电，24h 不间断连续作业</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">扩容与维护</h3>
+          <div class="section-content">
+            <div class="card-grid cols-2" style="margin-top:16px;">
+              <div class="info-card" style="text-align:left;">
+                <h4>🔧 故障处理</h4>
+                <p style="font-size:14px;">专用检修通道，人工可推开故障 STU，保证通道内至少 1 台正常运转，不会停线。</p>
+              </div>
+              <div class="info-card" style="text-align:left;">
+                <h4>📈 灵活扩展</h4>
+                <p style="font-size:14px;">方案可根据用户节拍变化进行拓展，检修口可随时增加 STU 车辆保证节拍增加。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== PTR 设备 ===== -->
+        <div class="tab-panel" data-tab="eq-ptr">
+          <h2 class="section-title">PTR 托盘搬运机器人</h2>
+          <div class="section-subtitle">Pallet Transportation Robot — Cyber Lift 系列 CL2-QS 型号</div>
+
+          <div class="split-2" style="margin-top:24px;">
+            <div class="figure">
+              <img src="images/PTR设备.jpg" alt="PTR托盘搬运机器人" data-lightbox style="display:block;margin:0 auto;max-height:300px;object-fit:contain;">
+              <p class="figure-caption">CL2-QS 托盘搬运机器人</p>
+            </div>
+            <div>
+              <h3 style="font-size:18px;margin-bottom:12px;">产品概述</h3>
+              <div class="section-content" style="font-size:14px;">
+                <p>实现<strong>托盘搬运、堆高</strong>的窄巷道紧凑型机器人。巷道宽度低至 <strong>1650mm</strong>，提供更高密度存储。侧向叉取特性可在巷道中一步到位对准托盘，举升取放到 <strong>2.2m</strong>。门架收起后总高度小于 2m，可进入一般电梯。</p>
+              </div>
+              <div class="card-grid cols-2" style="margin-top:16px;gap:12px;">
+                <div class="principle-card" style="padding:14px;">
+                  <h4>📍 室内导航</h4>
+                  <p style="font-size:13px;">4面墙+屋顶环境下导航作业</p>
+                </div>
+                <div class="principle-card" style="padding:14px;">
+                  <h4>📱 二维码导航</h4>
+                  <p style="font-size:13px;">地面二维码定位、修正路径、对接作业</p>
+                </div>
+                <div class="principle-card" style="padding:14px;">
+                  <h4>🗺️ SLAM 导航</h4>
+                  <p style="font-size:13px;">环境特征+反光贴+二维码特征混合导航</p>
+                </div>
+                <div class="principle-card" style="padding:14px;">
+                  <h4>🛡️ 多重防护</h4>
+                  <p style="font-size:13px;">前进后退避障+安全触边+叉臂避障+4个急停按钮</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">安全防护系统</h3>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="info-card">
+              <div class="info-card-icon">👁️</div>
+              <h4>前进后退避障</h4>
+              <p style="font-size:13px;">检测车体前约 5m 范围障碍物，安全制动区自动计算停车位置，紧急制动区 1.8m</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🛡️</div>
+              <h4>安全触边防护</h4>
+              <p style="font-size:13px;">受压立即停止，近场碰撞快速检测，碰撞时停车并报警，需恢复按钮确认</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🛑</div>
+              <h4>急停与恢复</h4>
+              <p style="font-size:13px;">底盘+门架共 4 个急停按钮与恢复按钮，分布各个方向，方便紧急操作</p>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">地面安装要求</h3>
+          <div class="card-grid cols-4" style="margin-top:16px;">
+            <div class="principle-card">
+              <h4>📏 平整度</h4>
+              <p style="font-size:13px;">2m 范围内 ≤5mm</p>
+            </div>
+            <div class="principle-card">
+              <h4>📐 坡度</h4>
+              <p style="font-size:13px;">＜3%（停车点＜1%）</p>
+            </div>
+            <div class="principle-card">
+              <h4>🪜 台阶</h4>
+              <p style="font-size:13px;">＜5mm</p>
+            </div>
+            <div class="principle-card">
+              <h4>🪨 硬度</h4>
+              <p style="font-size:13px;">C30 以上（＞30MPa）</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 搬运 AGV ===== -->
+        <div class="tab-panel" data-tab="eq-agv">
+          <h2 class="section-title">搬运 AGV</h2>
+          <div class="section-subtitle">潜伏式 AGV + Q1P 系列举升机器人</div>
+
+          <!-- 潜伏式 AGV -->
+          <h3 style="font-size:18px;margin-top:24px;">潜伏式 AGV</h3>
+          <div class="split-2" style="margin-top:16px;">
+            <div class="figure">
+              <img src="images/搬运AGV.jpg" alt="潜伏式AGV" data-lightbox style="display:block;margin:0 auto;max-height:300px;object-fit:contain;">
+              <p class="figure-caption">潜伏式 AGV</p>
+            </div>
+            <div>
+              <h4 style="margin-bottom:12px;">七大功能特性</h4>
+              <ul style="list-style:none;padding:0;line-height:2;font-size:14px;">
+                <li>📍 <strong>自主定位导航</strong>：激光 SLAM + 二维码混合导航，精确定位</li>
+                <li>🚗 <strong>柔性运动控制</strong>：双轮差速驱动，支持前进/后退/原地旋转</li>
+                <li>🔋 <strong>智能电源管理</strong>：多等级电量阀值控制，低电量自主充电</li>
+                <li>🛡️ <strong>多重安全防护</strong>：激光传感器 + 防撞触条 + 急停按钮</li>
+                <li>🖥️ <strong>人机交互</strong>：触控屏 + 声光告警，设备状态实时可见</li>
+                <li>📶 <strong>无线网络通信</strong>：WiFi 通信 + 无缝漫游，网络覆盖区无障碍</li>
+                <li>🔇 <strong>低噪音</strong>：操作区域噪音等级 <strong>＜75dB</strong>，符合国家环保要求</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 安全防护 -->
+          <h4 style="margin-top:32px;">安全防护详解</h4>
+          <div class="card-grid cols-3" style="margin-top:12px;">
+            <div class="info-card">
+              <div class="info-card-icon">🔍</div>
+              <h4>前置激光检测</h4>
+              <p style="font-size:13px;">最远检测 4m，2D 轮廓感知，根据背负货架尺寸自动调整避障区域，停车距离 150-400mm</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🛑</div>
+              <h4>前后急停按钮</h4>
+              <p style="font-size:13px;">车体前后各一，紧急情况人工介入紧急停止或恢复工作状态</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">💥</div>
+              <h4>前后防撞条</h4>
+              <p style="font-size:13px;">半包围防撞触条，碰撞时触发急停并告警，保护人员和车体</p>
+            </div>
+          </div>
+
+          <!-- Q1P 举升机器人 -->
+          <h3 style="font-size:18px;margin-top:48px;">Q1P 系列举升机器人</h3>
+          <div class="section-content">
+            <p>与潜伏式 AGV 配合使用，实现托盘的<strong>举升、搬运、对接</strong>功能，完成料箱库与托盘库之间的自动化物料转运。由 AGV 调度控制系统统一调度管理。</p>
+          </div>
+          <div class="figure" style="margin-top:16px;">
+            <img src="images/equipment/image7.png" alt="Q1P举升机器人" data-lightbox>
+            <p class="figure-caption">Q1P 系列举升机器人 — 配合潜伏式 AGV 完成物料自动化转运</p>
+          </div>
+        </div>
+
+        <!-- ===== 充电系统 ===== -->
+        <div class="tab-panel" data-tab="eq-charge">
+          <h2 class="section-title">充电桩与调度系统</h2>
+
+          <div class="card-grid cols-2" style="margin-top:24px;">
+            <div>
+              <h3 style="font-size:18px;margin-bottom:12px;">🔋 AGV 充电桩</h3>
+              <ul style="list-style:none;padding:0;line-height:2.2;font-size:14px;">
+                <li>⚡ 自主研发电池管理系统（BMS），实时监控，异常立即保护切断</li>
+                <li>⚡ 大功率充电器，满足快速充电需求</li>
+                <li>🔄 自动充电 + 手动充电两种模式</li>
+                <li>🖥️ 触控屏显示电压、电流、工作状态、告警信息</li>
+                <li>🛡️ 6重保护：输入过压/欠压、输出过压/过流、短路、过温</li>
+                <li>🔌 标准电源插座，外形小巧，占地面积小</li>
+                <li>🔧 浮动对接：直线导轨左右浮动 + 弹簧前后缓冲 + 橡胶减震垫</li>
+              </ul>
+            </div>
+            <div>
+              <h3 style="font-size:18px;margin-bottom:12px;">🎛️ AGV 调度控制系统</h3>
+              <p style="font-size:14px;color:var(--gray);margin-bottom:16px;">统一调度管理全部 AGV/PTR/STU 设备，实时监控运行状态</p>
+              <div class="card-grid cols-2" style="gap:12px;">
+                <div class="principle-card" style="padding:16px;">
+                  <h4>🗺️ 电子地图</h4>
+                  <p style="font-size:13px;">建立现场电子地图，实时监控各设备位置与运行状态、忙闲程度</p>
+                </div>
+                <div class="principle-card" style="padding:16px;">
+                  <h4>📋 任务调度</h4>
+                  <p style="font-size:13px;">智能分配搬运任务，优化多设备协同作业路径，避免死锁冲突</p>
+                </div>
+                <div class="principle-card" style="padding:16px;">
+                  <h4>🔗 无缝对接</h4>
+                  <p style="font-size:13px;">程序接口通用，与上位系统（WMS/WCS）无缝连接，数据传输完整</p>
+                </div>
+                <div class="principle-card" style="padding:16px;">
+                  <h4>📊 可视化监控</h4>
+                  <p style="font-size:13px;">直观查看 AMR 运行、充电、任务执行、规划路径、异常报警等信息</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 无线网络 -->
+          <h3 style="font-size:18px;margin-top:48px;">📶 无线网络架设方案</h3>
+          <div class="card-grid cols-2" style="margin-top:16px;">
+            <div class="info-card" style="text-align:left;">
+              <h4>AP 安装标准</h4>
+              <p style="font-size:14px;">AP 安装在距离地面 7~9 米高度（建议 3~5 米），主要活动区域信号强度 ＞-55dBm，ping 1500Byte 延时 ＜100ms。支持 2.4G 和 5.8G 双频段。</p>
+            </div>
+            <div class="info-card" style="text-align:left;">
+              <h4>网络要求</h4>
+              <p style="font-size:14px;">漫游 ping 延时 ＜200ms @0.8m/s 速度，上下行速率 ≥2Mbit。需做压力测试、并发测试模拟极端情况。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 章节5: 实施服务 ===== -->
+    <section id="ch-service" class="chapter">
+
+      <div class="section">
+        <!-- 子标签导航 -->
+        <div class="sub-tabs" id="serviceTabs">
+          <button class="tab-btn active" data-tab="sv-team">项目团队</button>
+          <button class="tab-btn" data-tab="sv-plan">施工计划</button>
+          <button class="tab-btn" data-tab="sv-quality">质量保证</button>
+          <button class="tab-btn" data-tab="sv-accept">验收方案</button>
+          <button class="tab-btn" data-tab="sv-after">售后服务</button>
+        </div>
+
+        <!-- ===== 项目团队 ===== -->
+        <div class="tab-panel active" data-tab="sv-team">
+          <h2 class="section-title">项目团队</h2>
+          <div class="section-subtitle">16+ 人专业团队 · 项目经理 100% 到场率 · 核心人员持证上岗</div>
+
+          <div class="split-2" style="margin-top:24px;">
+            <div>
+              <h3 style="font-size:18px;margin-bottom:16px;">组织架构与承诺</h3>
+              <div class="info-card" style="text-align:left;height:100%;">
+                <ul style="list-style:none;padding:8px 0;line-height:2.8;font-size:16px;">
+                  <li>👤 项目经理：全场驻留，质量监督、计划进度、各方协调</li>
+                  <li>🎓 专家组：方案评审、图纸审核、验收方案制定、重大技术决策</li>
+                  <li>🔧 控制系统技术员：AGV 安装调试阶段进驻，1~2 人全程指导</li>
+                  <li>💻 软件技术员：监控管理调试至试运行结束，1~2 人全程驻场</li>
+                  <li>🛡️ 质量安全经理：专职安全主管，全面负责工程安全措施</li>
+                  <li>📋 各职能部门：月/周/日进度报告，项目经理汇总向总经理汇报</li>
+                </ul>
+              </div>
+            </div>
+            <div class="figure">
+              <img src="images/专家组负责方案评审与重大技术决策.png" alt="专家组评审" data-lightbox style="display:block;margin:0 auto;">
+              <p class="figure-caption">专家组负责方案评审与重大技术决策</p>
+            </div>
+          </div>
+
+          <div class="card-grid cols-3" style="margin-top:32px;">
+            <div class="principle-card">
+              <div class="principle-icon">👥</div>
+              <h3>≥16 人投入</h3>
+              <p>承诺项目参与人数不少于 16 人，含机械设计、自动控制、软件开发等多类专业人才</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📍</div>
+              <h3>PM 100% 到场</h3>
+              <p>项目经理自货架进场前即进驻现场，基本全程驻留直至项目验收，确保沟通零延迟</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🎓</div>
+              <h3>核心人员持证</h3>
+              <p>项目经理及核心技术骨干均持有相关资质证书，团队含国务院特贴专家 2 人、正高级工程师 18 人</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 施工计划 ===== -->
+        <div class="tab-panel" data-tab="sv-plan">
+          <h2 class="section-title">施工计划</h2>
+          <div class="section-subtitle">总工期 160 天 · 四阶段有序推进 · 三级进度报告制度</div>
+
+          <div class="card-grid cols-2" style="margin-top:24px;">
+            <div class="info-card" style="text-align:left;">
+              <h4>📅 施工进度计划</h4>
+              <p style="font-size:14px;margin-bottom:12px;">总工期 <strong>160 天</strong>，进场时间以甲方通知为准。严格控制各工期节点，确保按期交付。</p>
+              <div class="figure">
+                <img src="images/施工进度计划表.png" alt="施工进度计划表" data-lightbox style="display:block;margin:0 auto;max-height:240px;object-fit:contain;">
+                <p class="figure-caption">施工进度计划表（点击放大）</p>
+              </div>
+            </div>
+            <div class="info-card" style="text-align:left;">
+              <h4>🔩 进场安装顺序</h4>
+              <ol style="font-size:14px;line-height:2.2;padding-left:20px;">
+                <li><strong>货架系统</strong> — 首批进场安装，项目经理同步进驻，与用户一同检查土建基础质量</li>
+                <li><strong>AGV 系统</strong> — 第二批进场，控制系统技术人员指挥接线安装、设备调试，1~2 人驻留至试运行</li>
+                <li><strong>控制柜 / 电缆 / 桥架</strong> — 电控系统全面部署，期间有临时替换人员和质量检查人员短暂停留</li>
+                <li><strong>IT 计算机系统</strong> — 监控、管理及 RF 技术人员进入现场，软硬件联调直至试运行结束，1~2 人</li>
+              </ol>
+              <p style="font-size:13px;color:var(--gray);margin-top:12px;line-height:1.8;">
+                📌 项目进度由甲乙双方按合同及正式文件加以保证<br>
+                📌 详细工期安排在合同签订后提交用户，确保满足要求<br>
+                📌 遇不可抗力因素影响时，项目进度做相应调整
+              </p>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">软件系统实施四阶段</h3>
+          <div class="card-grid cols-4" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">📝</div>
+              <h3>需求调研</h3>
+              <p>确定详细需求，生成需求文档和初步开发报告，明确各接口详细需求</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">⚙️</div>
+              <h3>开发设计</h3>
+              <p>子系统详细设计与单元开发，形成软件系统基本框架，总体集成开发</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🧪</div>
+              <h3>调试测试</h3>
+              <p>有效性测试计划，单元测试确认，单机调试与信息流模拟调试，BUG 测试</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">✅</div>
+              <h3>系统验收</h3>
+              <p>功能模块验收，开发文档+操作手册验收，整体联机自动运行验收</p>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">项目报告制度</h3>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="info-card">
+              <div class="info-card-icon">📊</div>
+              <h4>月进度报告</h4>
+              <p style="font-size:13px;">项目总结、安全、材料管理、设备制造交付、工程进度、预算质量、变更情况</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">📋</div>
+              <h4>周进度报告</h4>
+              <p style="font-size:13px;">安全综述、作业叙述、重要节点进展、完成情况、补救措施、双周计划、人员安排</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">📝</div>
+              <h4>日工作报告</h4>
+              <p style="font-size:13px;">劳动力、安全、材料设备、采购、到货、制作进度及其他重要情况记录</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 质量保证 ===== -->
+        <div class="tab-panel" data-tab="sv-quality">
+          <h2 class="section-title">质量保证</h2>
+          <div class="section-subtitle">ISO9001 全流程管控 · 五大风险应对 · 安全生产标准化</div>
+
+          <h3 style="font-size:18px;margin-top:8px;">质量管理体系认证</h3>
+          <div class="card-grid cols-2" style="margin-top:16px;">
+            <div class="info-card" style="text-align:left;">
+              <h4>🏅 核心认证</h4>
+              <ul style="list-style:none;padding:0;line-height:2;font-size:13px;">
+                <li>✅ GB/T19001-2016 / ISO9001:2015 质量管理体系</li>
+                <li>✅ GB/T24001-2016 / ISO14001:2015 环境管理体系</li>
+                <li>✅ ISO45001:2018 职业健康安全管理体系</li>
+                <li>✅ ISO/IEC27001:2022 信息安全管理体系</li>
+                <li>✅ ISO/IEC20000-1:2018 信息技术服务管理体系</li>
+                <li>✅ GB/T27922-2011 商品售后服务认证</li>
+                <li>✅ 安全生产标准化证书</li>
+              </ul>
+            </div>
+            <div class="info-card" style="text-align:left;">
+              <h4>🎯 质量目标</h4>
+              <ul style="list-style:none;padding:0;line-height:2;font-size:14px;">
+                <li>📐 工程产品最终一次交验合格率 <strong>≥90%</strong></li>
+                <li>🔬 技术创新投入占主营收入 <strong>＞3%</strong></li>
+                <li>😊 顾客满意度 <strong>≥90%</strong>（挑战值 ≥95%）</li>
+                <li>📦 出厂产品 100% 检验合格后包装发货</li>
+                <li>🔄 不合格产品标记隔离，不得进入下道工序</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="split-2" style="margin-top:24px;">
+            <div class="figure">
+              <img src="images/ISO90012015 质量管理体系认证.png" alt="质量管理体系认证" data-lightbox style="display:block;margin:0 auto;max-height:280px;object-fit:contain;">
+              <p class="figure-caption">ISO9001:2015 质量管理体系认证</p>
+            </div>
+            <div class="figure">
+              <img src="images/ISO450012018 职业健康安全管理体系.png" alt="职业健康安全认证" data-lightbox style="display:block;margin:0 auto;max-height:280px;object-fit:contain;">
+              <p class="figure-caption">ISO45001:2018 职业健康安全管理体系</p>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">五大风险评估与应对</h3>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">📐</div>
+              <h3>前期设计风险</h3>
+              <p>专项项目组，组员均有丰富行业大型项目设计经验，结合历史问题针对性优化方案</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🏭</div>
+              <h3>生产加工风险</h3>
+              <p>完善质量把控体系，多环节多节点检查，设计意图精准传达生产，问题早发现早处理</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🔧</div>
+              <h3>安装调试风险</h3>
+              <p>详细施工组织计划及施工流程，严格节点检查，保证工期及质量</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">⚡</div>
+              <h3>设备故障风险</h3>
+              <p>优中选优品牌选型，核心设备互为备份设计，单点故障不影响整体系统运行</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🖥️</div>
+              <h3>系统故障风险</h3>
+              <p>超融合架构防网络风暴，硬备份保证最坏情况下可恢复系统运行</p>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">安全生产管理要点</h3>
+          <div class="card-grid cols-4" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">🪪</div>
+              <h3>许可制度</h3>
+              <p style="font-size:12px;">动火/吊装/受限空间/高处作业持证审批，每日工作许可计划</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">⚡</div>
+              <h3>用电安全</h3>
+              <p style="font-size:12px;">三级配电 TN-S 系统，一机一闸一漏，定期检测漏电断路器</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🪖</div>
+              <h3>高处防护</h3>
+              <p style="font-size:12px;">2m 以上全身安全带+双钩，安全母索≥1500kg 锚固，梯子二人一组</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🔒</div>
+              <h3>上锁挂牌</h3>
+              <p style="font-size:12px;">检修前锁定隔离所有能源，每人各自上锁挂牌，违规立即开除</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🚒</div>
+              <h3>消防管理</h3>
+              <p style="font-size:12px;">动火区 10m 内清除易燃物，配备消防器材，监火人全程值守</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🏗️</div>
+              <h3>吊装安全</h3>
+              <p style="font-size:12px;">持证上岗统一指挥，吊索使用前检查，吊装区净空严禁人员进入</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">♻️</div>
+              <h3>环境保护</h3>
+              <p style="font-size:12px;">噪音≤84dB@2.5m，废弃物分类处置，有害废物交有资质单位处理</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📋</div>
+              <h3>文明施工</h3>
+              <p style="font-size:12px;">材料分类整齐堆放，施工区域日清日洁，佩戴出入证+安全帽</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 验收方案 ===== -->
+        <div class="tab-panel" data-tab="sv-accept">
+          <h2 class="section-title">验收方案</h2>
+          <div class="section-subtitle">四阶段验收体系 · 层层把关 · 确保系统稳定可靠</div>
+
+          <div class="card-grid cols-4" style="margin-top:24px;">
+            <div class="principle-card">
+              <div class="principle-icon">🏭</div>
+              <h3>① 出厂验收</h3>
+              <p style="font-size:13px;">制造过程工序检验+过程控制，ISO9001 全流程质控，检验合格后包装发货</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📦</div>
+              <h3>② 现场验收</h3>
+              <p style="font-size:13px;">到货后按装箱清单清点数量/品牌/规格，检测材质/涂层/外观/加工精度</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🔬</div>
+              <h3>③ 试运行验收</h3>
+              <p style="font-size:13px;">15 天初步验收(可用度>94%) + 30 天最终验收(可用度>98%)，含操作培训</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🎯</div>
+              <h3>④ 竣工验收</h3>
+              <p style="font-size:13px;">试运行无故障后稳定运行≥1个月，业主组织立体库项目整体竣工验收</p>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">货架系统出厂检测 — 五大试验</h3>
+          <div class="section-content" style="font-size:14px;color:var(--gray);margin-bottom:16px;">
+            测试地点：上海仓储物流设备工程技术研究中心（上海市科委唯一指定仓储物流设备研究中心）
+          </div>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="info-card">
+              <div class="info-card-icon">🔬</div>
+              <h4>钢材拉伸测试</h4>
+              <p style="font-size:13px;">30 吨级拉压机，验证屈服强度、极限抗拉强度、伸长率，对照出厂质检表</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🏗️</div>
+              <h4>立柱受压测试</h4>
+              <p style="font-size:13px;">100 吨级压力机，短柱截面承载力+长柱整体稳定性验证，指导选型</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🔗</div>
+              <h4>挂片刚度测试</h4>
+              <p style="font-size:13px;">梁柱半刚性连接节点刚度测试，建立多型号挂片数据库，支撑有限元分析</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">📐</div>
+              <h4>柱脚刚度测试</h4>
+              <p style="font-size:13px;">立柱-地面半刚性固定刚度测试，多型号与水泥块自由组合验证</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🧪</div>
+              <h4>盐雾腐蚀测试</h4>
+              <p style="font-size:13px;">镀锌板表面耐腐蚀性验证，喷塑/镀锌两种处理方式对比，适配不同环境</p>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">软件系统验收标准</h3>
+          <div class="card-grid cols-2" style="margin-top:16px;">
+            <div class="info-card" style="text-align:left;">
+              <h4>📋 测试层级</h4>
+              <ul style="list-style:none;padding:0;line-height:2.2;font-size:14px;">
+                <li>🔹 基本功能测试 → 单元测试 → 子系统测试</li>
+                <li>🔹 无负载集成测试（模拟数据）</li>
+                <li>🔹 有负载集成测试（实际数据）</li>
+                <li>🔹 系统压力测试</li>
+                <li>🔹 各级测试均提供测试计划和测试报告</li>
+              </ul>
+            </div>
+            <div class="info-card" style="text-align:left;">
+              <h4>📊 可用度指标</h4>
+              <ul style="list-style:none;padding:0;line-height:2.2;font-size:14px;">
+                <li>🟢 初步验收：连续运行 <strong>15 工作日</strong></li>
+                <li>🟢 可用度 = 正常时间/总时间 <strong>＞94%</strong></li>
+                <li>🔵 最终验收：连续运行 <strong>30 工作日</strong></li>
+                <li>🔵 可用度 = 正常时间/总时间 <strong>＞98%</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 售后服务 ===== -->
+        <div class="tab-panel" data-tab="sv-after">
+          <h2 class="section-title">售后服务</h2>
+          <div class="section-subtitle">2 年质保 · 7×24 全天候响应 · 全国服务网点覆盖</div>
+
+          <div class="card-grid cols-3" style="margin-top:24px;">
+            <div class="principle-card">
+              <div class="principle-icon">🛡️</div>
+              <h3>2 年质保期</h3>
+              <p>项目验收签字之日起 2 年。质保措施不到位则质保期顺延（每次+3个月）。生产/控制软件<strong>永久免费升级</strong></p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">⚡</div>
+              <h3>快速响应机制</h3>
+              <p><strong>7×24h</strong> 技术支持 · 响应 ≤<strong>1 小时</strong> · <strong>6 小时</strong>到场 · 一般故障 <strong>4 小时</strong>内排除 · 三次远程未解决即派人</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🔧</div>
+              <h3>定期主动维护</h3>
+              <p>每季度至少 1 次定期维护，3 工作日内提交维护记录。质保期首年及到期前各一次全面检修</p>
+            </div>
+          </div>
+
+          <div class="split-2" style="margin-top:32px;align-items:center;">
+            <div>
+              <h3 style="font-size:18px;margin-bottom:16px;">售后服务保障体系</h3>
+              <div class="info-card" style="text-align:left;height:100%;">
+                <h4 style="margin-bottom:12px;">质保期内（2年）</h4>
+                <ul style="list-style:none;padding:0;line-height:2;font-size:14px;">
+                  <li>🔧 故障处理、技术支持、软件升级、备件供应、定期维护 — <strong>费用全包</strong></li>
+                  <li>📞 <strong>7×24 小时</strong>技术支持，响应 <strong>≤1 小时</strong></li>
+                  <li>🚗 智能仓故障 <strong>1 小时响应、6 小时到场</strong>，一般故障 <strong>4 小时内排除</strong></li>
+                  <li>📋 同一故障三次远程未解决，<strong>派人现场处理</strong>；三次同一故障，出具<strong>书面说明及方案</strong></li>
+                  <li>🔌 相关系统接口调整，<strong>免费修改软件</strong>及功能完善</li>
+                  <li>📅 每季度至少 <strong>1 次定期维护</strong>，3 工作日内提交维护记录</li>
+                  <li>🔍 质保首年及到期前各 <strong>1 次全面检修</strong>，3 工作日内提交检修报告</li>
+                  <li>🔄 零部件质量问题 <strong>无偿更换维修</strong>，甲方原因损坏仅收成本费</li>
+                </ul>
+                <h4 style="margin:16px 0 8px;">质保期满后</h4>
+                <ul style="list-style:none;padding:0;line-height:2;font-size:14px;">
+                  <li>🏢 <strong>有偿终身服务</strong>，建议签订年度维保合同</li>
+                  <li>📞 免费咨询指导，无法解决则<strong>派遣工程师现场处理</strong></li>
+                  <li>📦 以<strong>优惠价</strong>提供备件供应、质量检验和维修</li>
+                  <li>✅ 任何时候提供的产品均<strong>符合系统要求、无缺陷、品质优良</strong></li>
+                </ul>
+              </div>
+            </div>
+            <div class="figure">
+              <img src="images/全国多区域售后服务网点png.png" alt="全国售后服务网点" data-lightbox>
+              <p class="figure-caption">全国多区域售后服务机构，及时高效响应</p>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">增值服务能力</h3>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="info-card">
+              <div class="info-card-icon">🖥️</div>
+              <h4>智能监控运维</h4>
+              <p style="font-size:13px;">设备异常实时报警，三维界面快速定位，颜色/闪烁/报表多方式显示记录报警信息</p>
+              <div class="figure" style="margin-top:8px;">
+                <img src="images/智能监控运维.png" alt="智能监控" data-lightbox style="display:block;margin:0 auto;max-height:140px;object-fit:contain;">
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🧠</div>
+              <h4>专家诊断系统</h4>
+              <p style="font-size:13px;">专家经验知识库嵌入，常规故障快速诊断+预防性维护建议，支持文字/语音检索</p>
+              <div class="figure" style="margin-top:8px;">
+                <img src="images/专家诊断系统.png" alt="专家诊断" data-lightbox style="display:block;margin:0 auto;max-height:140px;object-fit:contain;">
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">🎓</div>
+              <h4>虚拟培训系统</h4>
+              <p style="font-size:13px;">VR+PC 双模式虚拟培训，覆盖设备结构/操作/安全/维护，降低实体培训风险和成本</p>
+              <div class="figure" style="margin-top:8px;">
+                <img src="images/虚拟培训系统.png" alt="虚拟培训" data-lightbox style="display:block;margin:0 auto;max-height:140px;object-fit:contain;">
+              </div>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">系统维护制度</h3>
+          <div class="card-grid cols-2" style="margin-top:16px;">
+            <div class="info-card" style="text-align:left;">
+              <h4>🔐 安全管理</h4>
+              <ul style="list-style:none;padding:0;line-height:2;font-size:13px;">
+                <li>🔸 专设安全管理员，进入人员须安全培训合格登记</li>
+                <li>🔸 设备维修须两人以上进入，严禁单人作业</li>
+                <li>🔸 自动运行中严禁进入巷道，定期安全会议+检查</li>
+                <li>🔸 维护人员认真填写《维护记录表》留档</li>
+              </ul>
+            </div>
+            <div class="info-card" style="text-align:left;">
+              <h4>💻 计算机系统管理</h4>
+              <ul style="list-style:none;padding:0;line-height:2;font-size:13px;">
+                <li>🔸 每日检查库存数据备份，每周定期杀毒</li>
+                <li>🔸 服务器设开机+屏保密码，严禁非相关人员操作</li>
+                <li>🔸 修改系统程序详细记录内容+时间</li>
+                <li>🔸 故障第一时间到场解决，及时与公司交流信息</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 章节6: 公司资质 ===== -->
+    <section id="ch-qualification" class="chapter">
+
+      <div class="section">
+        <!-- 子标签导航 -->
+        <div class="sub-tabs" id="qualTabs">
+          <button class="tab-btn active" data-tab="ql-auth">授权代理</button>
+          <button class="tab-btn" data-tab="ql-certs">资质证书</button>
+          <button class="tab-btn" data-tab="ql-cases">业绩案例</button>
+          <button class="tab-btn" data-tab="ql-contact">联系我们</button>
+        </div>
+
+        <!-- ===== 授权代理 ===== -->
+        <div class="tab-panel active" data-tab="ql-auth">
+          <h2 class="section-title">制造商授权代理</h2>
+          <div class="section-subtitle">与行业领先品牌深度合作，确保设备品质与技术支持</div>
+
+          <div class="split-2" style="margin-top:24px;">
+            <div class="figure">
+              <img src="images/公司资质—资质证书/凯乐士授权代理书.png" alt="凯乐士授权代理书" data-lightbox>
+              <p class="figure-caption">凯乐士授权代理书</p>
+            </div>
+            <div class="figure">
+              <img src="images/公司资质—资质证书/海康授权代理书.png" alt="海康授权代理书" data-lightbox>
+              <p class="figure-caption">海康授权代理书</p>
+            </div>
+          </div>
+
+          <div class="card-grid cols-2" style="margin-top:32px;">
+            <div class="info-card" style="text-align:left;">
+              <h4>🤝 凯乐士 (GALAXIS)</h4>
+              <p style="font-size:14px;">专注于智能物流机器人及系统解决方案，PTR 托盘搬运机器人等核心设备合作伙伴，提供先进的多层穿梭车、料箱机器人等智能仓储核心装备。</p>
+            </div>
+            <div class="info-card" style="text-align:left;">
+              <h4>📡 海康机器人 (HIKROBOT)</h4>
+              <p style="font-size:14px;">全球领先的机器视觉与移动机器人供应商，Q1P 系列举升机器人、潜伏式 AGV 等核心设备合作伙伴，提供稳定的智能搬运解决方案。</p>
+            </div>
+          </div>
+
+          <div class="card-grid cols-3" style="margin-top:32px;">
+            <div class="principle-card">
+              <div class="principle-icon">✅</div>
+              <h3>正品保障</h3>
+              <p>所有授权代理产品均为原装正品，具备完整质量检测报告及出厂合格证书</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🔧</div>
+              <h3>技术直通</h3>
+              <p>厂商直接技术支持，进口品牌提供国内技术支持及本地化服务</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">📋</div>
+              <h3>长期合作</h3>
+              <p>与核心供应商建立长期战略合作关系，确保设备供应稳定、价格优势</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 资质证书 ===== -->
+        <div class="tab-panel" data-tab="ql-certs">
+          <h2 class="section-title">企业资质证书</h2>
+          <div class="section-subtitle">20+ 项国家级认证 · 覆盖质量/环境/安全/信息/服务全领域</div>
+
+          <h3 style="font-size:18px;margin-top:8px;">管理体系认证</h3>
+          <div class="card-grid cols-4" style="margin-top:16px;">
+            <div class="figure">
+              <img src="images/service/image224.png" alt="ISO9001质量管理体系" data-lightbox>
+              <p class="figure-caption">ISO9001:2015 质量管理体系</p>
+            </div>
+            <div class="figure">
+              <img src="images/公司资质—资质证书/职业健康安全管理体系认证证书.png" alt="ISO45001职业健康安全" data-lightbox>
+              <p class="figure-caption">ISO45001:2018 职业健康安全</p>
+            </div>
+            <div class="figure">
+              <img src="images/公司资质—资质证书/信息安全管理体系认证证书.jfif" alt="信息安全管理体系认证" data-lightbox>
+              <p class="figure-caption">ISO27001:2022 信息安全管理体系</p>
+            </div>
+            <div class="figure">
+              <img src="images/公司资质—资质证书/隐私信息管理体系认证证书.jfif" alt="隐私信息管理体系认证" data-lightbox>
+              <p class="figure-caption">ISO27701:2019 隐私信息管理体系</p>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">能力等级证书</h3>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="figure">
+              <img src="images/公司资质—资质证书/信息系统建设和服务能力 CS4 等级证书.jfif" alt="CS4等级证书" data-lightbox>
+              <p class="figure-caption">信息系统建设和服务能力 CS4 级</p>
+            </div>
+            <div class="figure">
+              <img src="images/公司资质—资质证书/CMMI 软件能力成熟度模型集成五级证书.jfif" alt="CMMI五级证书" data-lightbox>
+              <p class="figure-caption">CMMI 软件能力成熟度五级</p>
+            </div>
+            <div class="figure">
+              <img src="images/公司资质—资质证书/建筑业企业资质证书.png" alt="建筑业企业资质" data-lightbox>
+              <p class="figure-caption">建筑业企业资质（机电/智能化/总承包贰级）</p>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">产品认证</h3>
+          <div class="card-grid cols-2" style="margin-top:16px;">
+            <div class="figure">
+              <img src="images/公司资质—资质证书/CE 产品认证证书.jfif" alt="CE产品认证证书" data-lightbox>
+              <p class="figure-caption">CE 产品认证证书（含堆垛机/穿梭车/AGV/输送机/提升机等）</p>
+            </div>
+            <div class="figure">
+              <img src="images/公司资质—资质证书/安全生产标准化证书.png" alt="安全生产标准化" data-lightbox>
+              <p class="figure-caption">安全生产标准化证书</p>
+            </div>
+          </div>
+
+          <div class="info-card" style="margin-top:32px;text-align:left;">
+            <h4>📋 更多资质一览</h4>
+            <div class="card-grid cols-3" style="margin-top:12px;font-size:13px;line-height:2;">
+              <ul style="list-style:none;padding:0;">
+                <li>✅ 环境管理体系 ISO14001:2015</li>
+                <li>✅ 信息安全管理体系 ISO27001:2022</li>
+                <li>✅ 信息技术服务管理体系 ISO20000-1:2018</li>
+              </ul>
+              <ul style="list-style:none;padding:0;">
+                <li>✅ 商品售后服务认证 GB/T27922-2011</li>
+                <li>✅ 知识产权管理体系 GB/T29490-2023</li>
+                <li>✅ 国家级高新技术企业</li>
+              </ul>
+              <ul style="list-style:none;padding:0;">
+                <li>✅ 中关村高新技术企业</li>
+                <li>✅ 箱式提升机/多穿提升机 CE</li>
+                <li>✅ 安全生产标准化证书</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 业绩案例 ===== -->
+        <div class="tab-panel" data-tab="ql-cases">
+          <h2 class="section-title">业绩案例与公司实力</h2>
+          <div class="section-subtitle">40+ 年行业经验 · 服务众多行业头部企业 · 项目遍布全国</div>
+
+          <h3 style="font-size:18px;margin-top:8px;">标杆项目案例</h3>
+          <div class="card-grid cols-2" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">🏠</div>
+              <h3>方太厨具</h3>
+              <p>100 亩智能物流中心，实现从原材料到成品的全流程智能化仓储管理</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🌏</div>
+              <h3>正大集团 Saraburi</h3>
+              <p>冷链智能仓储物流系统，海外标杆项目，满足严苛的冷链温控需求</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🧵</div>
+              <h3>恒力化纤</h3>
+              <p>生产全流程智能物流系统，覆盖化纤行业从纺丝到包装的全自动化物流</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🪨</div>
+              <h3>中国巨石</h3>
+              <p>电子级玻璃纤维智能生产物流系统，满足高精度、高洁净度特种物料管理</p>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">核心客户资源</h3>
+          <div class="section-content" style="margin-top:16px;">
+            <div class="card-grid cols-5" style="gap:12px;">
+              <div class="principle-card" style="padding:16px;"><h4>🥛 蒙牛乳业</h4></div>
+              <div class="principle-card" style="padding:16px;"><h4>🧊 伊利股份</h4></div>
+              <div class="principle-card" style="padding:16px;"><h4>🍖 双汇集团</h4></div>
+              <div class="principle-card" style="padding:16px;"><h4>🏠 方太厨具</h4></div>
+              <div class="principle-card" style="padding:16px;"><h4>🧵 桐昆股份</h4></div>
+              <div class="principle-card" style="padding:16px;"><h4>🧶 恒逸石化</h4></div>
+              <div class="principle-card" style="padding:16px;"><h4>🧵 恒力化纤</h4></div>
+              <div class="principle-card" style="padding:16px;"><h4>🪡 新凤鸣</h4></div>
+              <div class="principle-card" style="padding:16px;"><h4>🌏 正大集团</h4></div>
+              <div class="principle-card" style="padding:16px;"><h4>🪨 中国巨石</h4></div>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">公司核心优势</h3>
+          <div class="card-grid cols-3" style="margin-top:16px;">
+            <div class="info-card">
+              <div class="info-card-icon">🔬</div>
+              <h4>技术研发实力</h4>
+              <p style="font-size:13px;">多项核心技术、成套装备、控制系统和软件系统，技术成熟、运行稳定，满足客户多元化需求</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">⚙️</div>
+              <h4>系统集成能力</h4>
+              <p style="font-size:13px;">多年积累知识库/工艺库/专家库/标准库，自主关键技术主导，集成国内外知名品牌物流装备</p>
+            </div>
+            <div class="info-card">
+              <div class="info-card-icon">👥</div>
+              <h4>人才队伍建设</h4>
+              <p style="font-size:13px;">国务院特贴专家 2 人 · 正高级工程师 18 人 · 副高 40 人 · 中级 145 人，团队稳定深耕行业</p>
+            </div>
+          </div>
+
+          <div class="info-card" style="margin-top:24px;text-align:left;">
+            <h4>📊 行业覆盖</h4>
+            <p style="font-size:14px;">公司在化纤、玻纤、食品饮料、家居家电、机械电子、医药等众多领域成功实施了多个知名项目，积累了丰富的细分行业项目实施经验。凭借 40 多年仓储物流行业经验积累，制定了完善的质量管控体系和精细的工作流程。</p>
+          </div>
+        </div>
+
+        <!-- ===== 联系我们 ===== -->
+        <div class="tab-panel" data-tab="ql-contact">
+          <h2 class="section-title">联系我们</h2>
+          <div class="section-subtitle">期待与您合作，共创智能仓储新未来</div>
+
+          <div class="card-grid cols-2" style="margin-top:24px;">
+            <div class="info-card" style="text-align:center;">
+              <div class="info-card-icon">🏢</div>
+              <h4>北自科技</h4>
+              <p style="font-size:14px;line-height:2;">
+                以"让物流更准、更快、更简"为使命<br>
+                专注智能仓储物流系统解决方案<br>
+                40+ 年行业深耕 · 100+ 成功案例
+              </p>
+            </div>
+            <div class="info-card" style="text-align:left;">
+              <h4>📞 联系方式</h4>
+              <ul style="list-style:none;padding:0;line-height:2.5;font-size:14px;">
+                <li>📍 地址：北京市xxx区xxx路xxx号</li>
+                <li>📞 电话：010-XXXXXXXX</li>
+                <li>📧 邮箱：info@beizitech.com</li>
+                <li>🌐 官网：www.beizitech.com</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 style="font-size:18px;margin-top:40px;">服务承诺</h3>
+          <div class="card-grid cols-4" style="margin-top:16px;">
+            <div class="principle-card">
+              <div class="principle-icon">🛡️</div>
+              <h3>2 年质保</h3>
+              <p style="font-size:13px;">项目验收之日起 2 年，软件永久免费升级</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">⚡</div>
+              <h3>7×24 小时</h3>
+              <p style="font-size:13px;">全天候技术支持，响应 ≤1 小时</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🚗</div>
+              <h3>6 小时到场</h3>
+              <p style="font-size:13px;">全国多区域服务网点，快速现场支持</p>
+            </div>
+            <div class="principle-card">
+              <div class="principle-icon">🔧</div>
+              <h3>终身服务</h3>
+              <p style="font-size:13px;">质保期满后提供有偿终身维保服务</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== 底部 ========== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 北自科技. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ========== 返回顶部 ========== -->
+  <button id="backToTop" class="back-to-top" title="返回顶部">&uarr;</button>
+
+  <!-- ========== 脚本 ========== -->
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    // 页面加载完成后隐藏加载器
+    window.addEventListener('load', function () {
+      var loader = document.getElementById('page-loader');
+      if (loader) {
+        loader.classList.add('hidden');
+        setTimeout(function () { loader.remove(); }, 500);
+      }
+    });
+  </script>
+
+</body>
+</html>
